@@ -1,0 +1,1250 @@
+[
+ {
+  "name": "A01",
+  "series": "A: predictive information",
+  "rule": "{{x,y,y},{z,w,y}} -> {{z,u,v},{w,v,y},{u,z,z},{u,z,u}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 254026962,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.1136,
+   "sites_end_sd": 0.4378,
+   "sites_growth": 0.0,
+   "choice_bits": 0.0958,
+   "parallelism": 1.111
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.1233,
+   "all_dim": 1.5824,
+   "ratio": null,
+   "rimness": 1.0514,
+   "gap": 22.7269,
+   "frozen": 0.0879
+  }
+ },
+ {
+  "name": "A02",
+  "series": "A: predictive information",
+  "rule": "{{x,x,y},{x,z,w}} -> {{z,z},{z,z,u},{w,y,z},{u,y,u}}",
+  "initial": "{{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1}}",
+  "seed": 1517386184,
+  "activity": {
+   "universes": 30,
+   "sites_end": 1.2,
+   "sites_end_sd": 0.4761,
+   "sites_growth": 0.0,
+   "choice_bits": 0.1977,
+   "parallelism": 1.2051
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.0646,
+   "all_dim": 2.0353,
+   "ratio": null,
+   "rimness": 0.5239,
+   "gap": 7.4809,
+   "frozen": 0.9734
+  }
+ },
+ {
+  "name": "A03",
+  "series": "A: predictive information",
+  "rule": "{{x,y,y},{z,w,y}} -> {{y,z,z},{z,u,v},{w,v,y},{u,w,u}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1234074686,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.1136,
+   "sites_end_sd": 0.3174,
+   "sites_growth": 0.0,
+   "choice_bits": 0.114,
+   "parallelism": 1.112
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.4762,
+   "all_dim": 1.8912,
+   "ratio": null,
+   "rimness": 1.0738,
+   "gap": 12.6337,
+   "frozen": 0.0823
+  }
+ },
+ {
+  "name": "A04",
+  "series": "A: predictive information",
+  "rule": "{{x,x,y},{x,z,w}} -> {{x,x},{x,w,u},{z,z,w},{u,y,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1649364609,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.0,
+   "sites_end_sd": 0.0,
+   "sites_growth": 0.0,
+   "choice_bits": 0.0001,
+   "parallelism": 1.0001
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.6042,
+   "all_dim": 2.336,
+   "ratio": null,
+   "rimness": 1.0646,
+   "gap": 6.0716,
+   "frozen": 0.5605
+  }
+ },
+ {
+  "name": "A05",
+  "series": "A: predictive information",
+  "rule": "{{x,y,y},{z,w,x}} -> {{z,z,z},{z,z,u},{w,u},{w,u,x}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1453511912,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.0,
+   "sites_end_sd": 0.0,
+   "sites_growth": 0.0,
+   "choice_bits": 0.0004,
+   "parallelism": 1.0
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.2109,
+   "all_dim": 2.7969,
+   "ratio": null,
+   "rimness": 1.1742,
+   "gap": 2.1696,
+   "frozen": 0.0
+  }
+ },
+ {
+  "name": "A06",
+  "series": "A: predictive information",
+  "rule": "{{x,y,z},{y,w,x}} -> {{y,u,x},{z,u,w},{w,w,u},{u,z,u}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1669491637,
+  "activity": {
+   "universes": 43,
+   "sites_end": 6.2093,
+   "sites_end_sd": 4.8396,
+   "sites_growth": -0.0,
+   "choice_bits": 2.2384,
+   "parallelism": 5.6756
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.2295,
+   "all_dim": 2.1484,
+   "ratio": null,
+   "rimness": 0.5265,
+   "gap": 5.081,
+   "frozen": 0.9332
+  }
+ },
+ {
+  "name": "A07",
+  "series": "A: predictive information",
+  "rule": "{{x,y,z},{y,w,x}} -> {{x,u,x},{w,w,u},{w,u,x},{u,z,u}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 675410317,
+  "activity": {
+   "universes": 44,
+   "sites_end": 3.7045,
+   "sites_end_sd": 1.7784,
+   "sites_growth": -0.0,
+   "choice_bits": 1.7122,
+   "parallelism": 3.5204
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.1134,
+   "all_dim": 2.0255,
+   "ratio": null,
+   "rimness": 0.5439,
+   "gap": 5.7209,
+   "frozen": 0.9534
+  }
+ },
+ {
+  "name": "A08",
+  "series": "A: predictive information",
+  "rule": "{{x,y,z},{x,z,w}} -> {{x,u,y},{y,y,u},{z,w,x},{u,w,u}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 955004620,
+  "activity": {
+   "universes": 42,
+   "sites_end": 4.5238,
+   "sites_end_sd": 2.7276,
+   "sites_growth": -0.0,
+   "choice_bits": 1.9176,
+   "parallelism": 4.2439
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.1272,
+   "all_dim": 2.0754,
+   "ratio": null,
+   "rimness": 0.5249,
+   "gap": 5.0148,
+   "frozen": 0.9445
+  }
+ },
+ {
+  "name": "A09",
+  "series": "A: predictive information",
+  "rule": "{{x,y,z},{y,w,x}} -> {{x,u,w},{y,u,y},{w,w,y},{u,x,z}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1529579668,
+  "activity": {
+   "universes": 41,
+   "sites_end": 641.5366,
+   "sites_end_sd": 56.1314,
+   "sites_growth": 0.9775,
+   "choice_bits": 8.2609,
+   "parallelism": 67.2913
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.379,
+   "all_dim": 2.1495,
+   "ratio": null,
+   "rimness": 0.6356,
+   "gap": 2.659,
+   "frozen": 0.8717
+  }
+ },
+ {
+  "name": "A10",
+  "series": "A: predictive information",
+  "rule": "{{x,y,z},{y,w,x}} -> {{x,u,w},{y,w,w},{w,w,u},{u,z,z}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1227863378,
+  "activity": {
+   "universes": 35,
+   "sites_end": 844.2571,
+   "sites_end_sd": 88.4968,
+   "sites_growth": 0.9399,
+   "choice_bits": 8.7382,
+   "parallelism": 62.223
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.4421,
+   "all_dim": 2.3802,
+   "ratio": null,
+   "rimness": 0.6973,
+   "gap": 2.1437,
+   "frozen": 0.9036
+  }
+ },
+ {
+  "name": "B01",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{y,z}} -> {{x,z},{y,w},{w,z},{u,w,w}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1106979578,
+  "activity": {
+   "universes": 44,
+   "sites_end": 8380.1136,
+   "sites_end_sd": 3646.5207,
+   "sites_growth": 0.9994,
+   "choice_bits": 10.5088,
+   "parallelism": 105.4229
+  },
+  "dispersion": {
+   "universes": 10,
+   "active_dim": 1.525,
+   "all_dim": 1.987,
+   "ratio": null,
+   "rimness": 1.0939,
+   "gap": 1.0115,
+   "frozen": 0.559
+  }
+ },
+ {
+  "name": "B02",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{z,x,w}} -> {{x,w},{y,y,u},{u,w},{u,w}}",
+  "initial": "{{1,1},{1,1,1}}",
+  "seed": 1852104548,
+  "activity": {
+   "universes": 44,
+   "sites_end": 2.7273,
+   "sites_end_sd": 1.2856,
+   "sites_growth": -0.0,
+   "choice_bits": 1.3259,
+   "parallelism": 1.3509
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.0745,
+   "all_dim": 2.0601,
+   "ratio": null,
+   "rimness": 0.5397,
+   "gap": 5.1324,
+   "frozen": 0.9581
+  }
+ },
+ {
+  "name": "B03",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{x,z}} -> {{x,w},{y,w},{z,w},{w,w,y}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1998915269,
+  "activity": {
+   "universes": 44,
+   "sites_end": 64.9545,
+   "sites_end_sd": 18.1571,
+   "sites_growth": 0.4732,
+   "choice_bits": 6.4511,
+   "parallelism": 48.2207
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.0774,
+   "all_dim": 2.0595,
+   "ratio": null,
+   "rimness": 0.6156,
+   "gap": 7.1714,
+   "frozen": 0.9777
+  }
+ },
+ {
+  "name": "B04",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{y,z}} -> {{z,x},{z,x},{z,w,u},{w,y}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 225792741,
+  "activity": {
+   "universes": 25,
+   "sites_end": 2349.4,
+   "sites_end_sd": 175.1584,
+   "sites_growth": 0.9921,
+   "choice_bits": 10.1211,
+   "parallelism": 63.3433
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.7074,
+   "all_dim": 2.8861,
+   "ratio": null,
+   "rimness": 0.7566,
+   "gap": 1.5232,
+   "frozen": 0.9064
+  }
+ },
+ {
+  "name": "B05",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{z,y}} -> {{x,z,y},{x,w},{w,y},{w,z}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 481255803,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.1818,
+   "sites_end_sd": 0.575,
+   "sites_growth": 0.0,
+   "choice_bits": 1.1441,
+   "parallelism": 1.1767
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 0.9174,
+   "all_dim": 2.453,
+   "ratio": null,
+   "rimness": 0.6062,
+   "gap": 3.0744,
+   "frozen": 0.9785
+  }
+ },
+ {
+  "name": "B06",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{x,z}} -> {{x,x},{y,w},{z,w,x},{w,z}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1301969002,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.3864,
+   "sites_end_sd": 1.1524,
+   "sites_growth": 0.0,
+   "choice_bits": 1.2339,
+   "parallelism": 1.3548
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 0.9226,
+   "all_dim": 2.7499,
+   "ratio": null,
+   "rimness": 0.5444,
+   "gap": 2.5453,
+   "frozen": 0.986
+  }
+ },
+ {
+  "name": "B07",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{y,z}} -> {{x,w},{z,w},{z,w},{w,z,w}}",
+  "initial": "{{1,2},{2,3},{3,3},{3,4}}",
+  "seed": 1962500929,
+  "activity": {
+   "universes": 38,
+   "sites_end": 3476.0263,
+   "sites_end_sd": 81.7237,
+   "sites_growth": 0.9888,
+   "choice_bits": 10.6939,
+   "parallelism": 93.6831
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.6843,
+   "all_dim": 2.2211,
+   "ratio": null,
+   "rimness": 0.8158,
+   "gap": 1.6062,
+   "frozen": 0.6279
+  }
+ },
+ {
+  "name": "B08",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{z,y}} -> {{x,w},{y,y,x},{w,y},{w,z}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1202358865,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.2727,
+   "sites_end_sd": 0.8624,
+   "sites_growth": 0.0,
+   "choice_bits": 1.1818,
+   "parallelism": 1.2672
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 0.8777,
+   "all_dim": 2.4485,
+   "ratio": null,
+   "rimness": 0.7734,
+   "gap": 2.6469,
+   "frozen": 0.9793
+  }
+ },
+ {
+  "name": "B09",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{x,z}} -> {{x,y},{z,w},{w,y},{w,z,y}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1390482237,
+  "activity": {
+   "universes": 44,
+   "sites_end": 1.6364,
+   "sites_end_sd": 1.2264,
+   "sites_growth": 0.0,
+   "choice_bits": 1.4461,
+   "parallelism": 1.6122
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 0.9434,
+   "all_dim": 2.5072,
+   "ratio": null,
+   "rimness": 0.6471,
+   "gap": 2.5131,
+   "frozen": 0.977
+  }
+ },
+ {
+  "name": "B10",
+  "series": "B: medium germ entropy",
+  "rule": "{{x,y},{x,z}} -> {{x,y},{y,w},{z,w},{w,z}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1074713690,
+  "activity": {
+   "universes": 44,
+   "sites_end": 14363.5909,
+   "sites_end_sd": 55.6243,
+   "sites_growth": 0.9995,
+   "choice_bits": 13.7373,
+   "parallelism": 222.1067
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1462,
+   "all_dim": 2.3927,
+   "ratio": null,
+   "rimness": 1.0366,
+   "gap": 1.3287,
+   "frozen": 0.0166
+  }
+ },
+ {
+  "name": "L01",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y,z},{y,w,x}} -> {{y,z,w},{y,u,w},{w,w,u},{u,z,w}}",
+  "initial": "{{1,2,1},{2,1,1}}",
+  "seed": 2129667978,
+  "activity": {
+   "universes": 25,
+   "sites_end": 568.32,
+   "sites_end_sd": 187.0334,
+   "sites_growth": 0.9396,
+   "choice_bits": 8.032,
+   "parallelism": 51.59
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.2001,
+   "all_dim": 2.3018,
+   "ratio": 0.5549,
+   "rimness": 0.6483,
+   "gap": 3.3732,
+   "frozen": 0.9408
+  }
+ },
+ {
+  "name": "L02",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y,z},{y,w,x}} -> {{x,u,w},{y,y,w},{w,w,u},{u,z,y}}",
+  "initial": "{{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,2,1},{2,1,1}}",
+  "seed": 1004013243,
+  "activity": {
+   "universes": 22,
+   "sites_end": 316.0455,
+   "sites_end_sd": 84.7802,
+   "sites_growth": 0.7831,
+   "choice_bits": 7.3258,
+   "parallelism": 40.9518
+  },
+  "dispersion": {
+   "universes": 11,
+   "active_dim": 1.1859,
+   "all_dim": 2.4108,
+   "ratio": 0.5522,
+   "rimness": 0.634,
+   "gap": 4.1498,
+   "frozen": 0.9579
+  }
+ },
+ {
+  "name": "L03",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y,z},{y,w,x}} -> {{x,w,u},{x,u,w},{y,w,w},{z,x,w}}",
+  "initial": "{{1,2,2},{2,2,1},{1,3,2},{3,3,1},{3,2,3},{2,1,3}}",
+  "seed": 1262830405,
+  "activity": {
+   "universes": 25,
+   "sites_end": 724.76,
+   "sites_end_sd": 161.9618,
+   "sites_growth": 0.9551,
+   "choice_bits": 8.4846,
+   "parallelism": 55.0072
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.3836,
+   "all_dim": 2.6113,
+   "ratio": 0.5628,
+   "rimness": 0.6639,
+   "gap": 3.0321,
+   "frozen": 0.9195
+  }
+ },
+ {
+  "name": "L04",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y},{z,y}} -> {{w,x},{w,x,u},{w,y},{w,z}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 1332771545,
+  "activity": {
+   "universes": 44,
+   "sites_end": 50.8636,
+   "sites_end_sd": 27.2352,
+   "sites_growth": 0.4739,
+   "choice_bits": 5.4149,
+   "parallelism": 38.3897
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.0749,
+   "all_dim": 2.2592,
+   "ratio": 0.501,
+   "rimness": 0.6141,
+   "gap": 5.5247,
+   "frozen": 0.989
+  }
+ },
+ {
+  "name": "L05",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y,z},{y,w,x}} -> {{x,u,w},{y,z,w},{w,w,u},{u,z,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1973165014,
+  "activity": {
+   "universes": 23,
+   "sites_end": 629.3043,
+   "sites_end_sd": 104.3353,
+   "sites_growth": 0.9224,
+   "choice_bits": 8.1631,
+   "parallelism": 54.1706
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.4556,
+   "all_dim": 2.4062,
+   "ratio": 0.6005,
+   "rimness": 0.6663,
+   "gap": 2.6312,
+   "frozen": 0.9008
+  }
+ },
+ {
+  "name": "L06",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y,x},{x,z,x}} -> {{x,w,x},{y,x,x},{y,z,y},{z,w,z}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 690936533,
+  "activity": {
+   "universes": 44,
+   "sites_end": 857.4545,
+   "sites_end_sd": 84.2708,
+   "sites_growth": 0.8341,
+   "choice_bits": 9.8182,
+   "parallelism": 109.9881
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.9788,
+   "all_dim": 2.9175,
+   "ratio": 0.7085,
+   "rimness": 0.6104,
+   "gap": 1.9167,
+   "frozen": 0.7635
+  }
+ },
+ {
+  "name": "L07",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y},{z,y}} -> {{x,x,z},{w,x},{w,y},{w,z}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 64704105,
+  "activity": {
+   "universes": 44,
+   "sites_end": 53.8409,
+   "sites_end_sd": 18.4563,
+   "sites_growth": 0.4718,
+   "choice_bits": 5.8757,
+   "parallelism": 41.117
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.2479,
+   "all_dim": 2.2823,
+   "ratio": 0.5565,
+   "rimness": 0.7579,
+   "gap": 7.4526,
+   "frozen": 0.9778
+  }
+ },
+ {
+  "name": "L08",
+  "series": "L: 3D-like growth, concentrated activity",
+  "rule": "{{x,y},{x,z}} -> {{x,w},{y,x,x},{y,w},{z,w}}",
+  "initial": "{{1,1},{1,1}}",
+  "seed": 636930552,
+  "activity": {
+   "universes": 44,
+   "sites_end": 52.6818,
+   "sites_end_sd": 18.0514,
+   "sites_growth": 0.4799,
+   "choice_bits": 5.8698,
+   "parallelism": 41.1562
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.0688,
+   "all_dim": 2.0678,
+   "ratio": 0.5465,
+   "rimness": 0.5942,
+   "gap": 7.207,
+   "frozen": 0.9777
+  }
+ },
+ {
+  "name": "H01",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{x,w,z}} -> {{x,u,y},{x,u,z},{y,w,y},{w,u,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 935674562,
+  "activity": {
+   "universes": 44,
+   "sites_end": 850.5227,
+   "sites_end_sd": 56.7877,
+   "sites_growth": 0.8426,
+   "choice_bits": 9.7975,
+   "parallelism": 107.3988
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1436,
+   "all_dim": 2.9624,
+   "ratio": 0.7236,
+   "rimness": 0.627,
+   "gap": 1.7807,
+   "frozen": 0.7544
+  }
+ },
+ {
+  "name": "H02",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{z,w,x}} -> {{x,w,y},{x,u,x},{y,w,y},{w,u,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 593809422,
+  "activity": {
+   "universes": 44,
+   "sites_end": 893.4773,
+   "sites_end_sd": 95.7899,
+   "sites_growth": 0.814,
+   "choice_bits": 9.899,
+   "parallelism": 112.0909
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1375,
+   "all_dim": 3.0323,
+   "ratio": 0.72,
+   "rimness": 0.5883,
+   "gap": 1.6832,
+   "frozen": 0.7572
+  }
+ },
+ {
+  "name": "H03",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{x,w,z}} -> {{x,u,z},{y,w,y},{z,w,y},{w,u,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1938378805,
+  "activity": {
+   "universes": 44,
+   "sites_end": 894.2727,
+   "sites_end_sd": 104.2083,
+   "sites_growth": 0.8153,
+   "choice_bits": 9.89,
+   "parallelism": 112.1195
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0961,
+   "all_dim": 2.9401,
+   "ratio": 0.7403,
+   "rimness": 0.6154,
+   "gap": 1.7161,
+   "frozen": 0.7594
+  }
+ },
+ {
+  "name": "H04",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,x},{z,w,y}} -> {{y,z},{z,z,x},{z,z,z},{w,u,x}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 801071241,
+  "activity": {
+   "universes": 39,
+   "sites_end": 4114.2308,
+   "sites_end_sd": 355.5543,
+   "sites_growth": 0.9709,
+   "choice_bits": 11.2442,
+   "parallelism": 46.8661
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 1.5772,
+   "all_dim": 2.4923,
+   "ratio": 0.6573,
+   "rimness": 0.6541,
+   "gap": 1.4854,
+   "frozen": 0.9004
+  }
+ },
+ {
+  "name": "H05",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{y,w,u}} -> {{x,v,x},{z,v,w},{w,v,v},{v,z,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 376381796,
+  "activity": {
+   "universes": 43,
+   "sites_end": 30064.2791,
+   "sites_end_sd": 153.7083,
+   "sites_growth": 0.9991,
+   "choice_bits": 13.9668,
+   "parallelism": 211.8854
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.3682,
+   "all_dim": 2.5478,
+   "ratio": 0.9176,
+   "rimness": 0.9677,
+   "gap": 1.2599,
+   "frozen": 0.0819
+  }
+ },
+ {
+  "name": "H06",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{z,w,u}} -> {{x,z,v},{y,a,y},{w,u,v},{a,w,x}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1049242386,
+  "activity": {
+   "universes": 44,
+   "sites_end": 13780.0682,
+   "sites_end_sd": 196.8642,
+   "sites_growth": 0.9952,
+   "choice_bits": 12.703,
+   "parallelism": 138.1751
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.5012,
+   "all_dim": 2.8105,
+   "ratio": 0.8743,
+   "rimness": 1.0609,
+   "gap": 1.3124,
+   "frozen": 0.1068
+  }
+ },
+ {
+  "name": "H07",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{y,w,u}} -> {{x,z,v},{y,v,y},{w,w,v},{v,u,w}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 1897758411,
+  "activity": {
+   "universes": 44,
+   "sites_end": 40923.4318,
+   "sites_end_sd": 211.8897,
+   "sites_growth": 1.0,
+   "choice_bits": 14.3627,
+   "parallelism": 203.265
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.6084,
+   "all_dim": 2.8142,
+   "ratio": 0.9467,
+   "rimness": 1.0075,
+   "gap": 1.2059,
+   "frozen": 0.0109
+  }
+ },
+ {
+  "name": "H08",
+  "series": "H: 3D-like growth, dispersed activity",
+  "rule": "{{x,y,z},{w,z,u}} -> {{y,y,x},{w,v,y},{v,u,u},{v,v,z}}",
+  "initial": "{{1,1,1},{1,1,1}}",
+  "seed": 919198688,
+  "activity": {
+   "universes": 44,
+   "sites_end": 35974.8864,
+   "sites_end_sd": 232.949,
+   "sites_growth": 1.0043,
+   "choice_bits": 14.1683,
+   "parallelism": 117.3406
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.261,
+   "all_dim": 2.4949,
+   "ratio": 0.9213,
+   "rimness": 1.0637,
+   "gap": 1.1984,
+   "frozen": 0.0415
+  }
+ },
+ {
+  "name": "G01",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w},{u,w,v,a}} -> {{x,u,u,u},{x,b},{v,b},{c,x,u,b},{c,y,v,w}}",
+  "initial": "{{1,2,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1}}",
+  "seed": 348071467,
+  "activity": {
+   "universes": 44,
+   "sites_end": 281.0,
+   "sites_end_sd": 34.9532,
+   "sites_growth": 0.5467,
+   "choice_bits": 7.5776,
+   "parallelism": 72.2361
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0677,
+   "all_dim": 3.4496,
+   "ratio": 0.6189,
+   "rimness": 0.7644,
+   "gap": 3.1399,
+   "frozen": 0.91
+  }
+ },
+ {
+  "name": "G02",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w},{u,w,v,a}} -> {{x,u,u,u},{v,b},{v,b},{a,z},{c,x,u,b},{c,y,v,w}}",
+  "initial": "{{1,1,1,1},{1,1,1,1},{2,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1}}",
+  "seed": 680964294,
+  "activity": {
+   "universes": 43,
+   "sites_end": 267.2326,
+   "sites_end_sd": 44.0279,
+   "sites_growth": 0.5574,
+   "choice_bits": 7.463,
+   "parallelism": 66.9193
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0637,
+   "all_dim": 3.3126,
+   "ratio": 0.6177,
+   "rimness": 0.8147,
+   "gap": 3.2262,
+   "frozen": 0.9115
+  }
+ },
+ {
+  "name": "G03",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u},{v,w,a,b,c}} -> {{x,v,d,v,a},{b,z},{b,z},{d,x,v,e,a},{d,y,e,w,d}}",
+  "initial": "{{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,2,1,1},{1,1,1,1,1},{1,1,1,1,1}}",
+  "seed": 160866285,
+  "activity": {
+   "universes": 44,
+   "sites_end": 248.8636,
+   "sites_end_sd": 36.0729,
+   "sites_growth": 0.549,
+   "choice_bits": 7.4012,
+   "parallelism": 66.7484
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0725,
+   "all_dim": 3.4236,
+   "ratio": 0.6093,
+   "rimness": 0.9123,
+   "gap": 3.3651,
+   "frozen": 0.8985
+  }
+ },
+ {
+  "name": "G04",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u},{v,w,a,b,c}} -> {{x,v,d,v,d},{y,y},{a,e},{b,d},{d,x,v,e,u},{d,y,e,w,b}}",
+  "initial": "{{1,2,1,1,1},{1,1,2,1,3},{1,1,1,1,1},{1,1,1,1,1},{1,1,4,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1}}",
+  "seed": 477005551,
+  "activity": {
+   "universes": 44,
+   "sites_end": 260.5,
+   "sites_end_sd": 47.987,
+   "sites_growth": 0.5416,
+   "choice_bits": 7.4077,
+   "parallelism": 66.0924
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0923,
+   "all_dim": 3.2334,
+   "ratio": 0.6448,
+   "rimness": 0.8283,
+   "gap": 4.1026,
+   "frozen": 0.8918
+  }
+ },
+ {
+  "name": "G05",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u},{v,w,a,b,c}} -> {{x,x},{x,v,d,v,d},{y,w},{z,b},{a,e},{d,x,b,e,b},{d,y,e,w,y}}",
+  "initial": "{{1,1,1,1,1},{1,1,1,1,2},{1,1,1,1,1},{1,1,3,1,1},{1,1,2,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,4,1,1,5},{1,1,1,1,1},{1,1,1,1,1},{1,1,2,1,1}}",
+  "seed": 1328847478,
+  "activity": {
+   "universes": 44,
+   "sites_end": 306.3864,
+   "sites_end_sd": 36.7808,
+   "sites_growth": 0.5443,
+   "choice_bits": 7.686,
+   "parallelism": 75.7904
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.2111,
+   "all_dim": 3.4381,
+   "ratio": 0.6272,
+   "rimness": 0.7261,
+   "gap": 3.0997,
+   "frozen": 0.8922
+  }
+ },
+ {
+  "name": "G06",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u},{v,w,a,b,c}} -> {{x,v,z,v,d},{x,e},{y,y},{w,b},{d,x,v,e,v},{d,y,e,w,a},{e,x}}",
+  "initial": "{{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,2,1,2},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1}}",
+  "seed": 1794537981,
+  "activity": {
+   "universes": 44,
+   "sites_end": 258.0682,
+   "sites_end_sd": 40.659,
+   "sites_growth": 0.5281,
+   "choice_bits": 7.4364,
+   "parallelism": 66.7354
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.2022,
+   "all_dim": 3.4669,
+   "ratio": 0.6388,
+   "rimness": 0.6942,
+   "gap": 3.9329,
+   "frozen": 0.9062
+  }
+ },
+ {
+  "name": "G07",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u,v},{a,w,b,c,d,e}} -> {{x,a,z,a,f,f},{x,f},{w,y},{f,x,a,g,g,g},{f,y,g,w,b,c}}",
+  "initial": "{{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,1,2,1,1},{1,1,1,1,1,1},{1,1,3,1,3,1},{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,1,1,1,1}}",
+  "seed": 886301509,
+  "activity": {
+   "universes": 44,
+   "sites_end": 268.8409,
+   "sites_end_sd": 35.2691,
+   "sites_growth": 0.5458,
+   "choice_bits": 7.4949,
+   "parallelism": 68.7544
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.3047,
+   "all_dim": 3.5242,
+   "ratio": 0.6621,
+   "rimness": 0.6675,
+   "gap": 3.9477,
+   "frozen": 0.8918
+  }
+ },
+ {
+  "name": "G08",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u,v},{a,w,b,c,d,e}} -> {{x,a,z,a,f,g},{y,c},{f,x,a,g,g,x},{f,y,g,w,b,c}}",
+  "initial": "{{1,1,2,1,1,1},{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,1,1,1,1}}",
+  "seed": 1304583929,
+  "activity": {
+   "universes": 44,
+   "sites_end": 227.4545,
+   "sites_end_sd": 47.533,
+   "sites_growth": 0.5548,
+   "choice_bits": 7.1383,
+   "parallelism": 59.5786
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1224,
+   "all_dim": 3.3216,
+   "ratio": 0.6411,
+   "rimness": 0.6417,
+   "gap": 4.638,
+   "frozen": 0.9004
+  }
+ },
+ {
+  "name": "G09",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u,v},{a,w,b,c,d,e}} -> {{x,a,z,a,f,z},{x,g},{w,y},{f,x,a,g,g,u},{f,y,g,w,b,b}}",
+  "initial": "{{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,2,1,1,1},{1,1,1,1,1,1},{1,1,1,1,1,1},{1,1,2,1,1,1}}",
+  "seed": 707683184,
+  "activity": {
+   "universes": 44,
+   "sites_end": 229.9318,
+   "sites_end_sd": 35.5549,
+   "sites_growth": 0.5341,
+   "choice_bits": 7.2763,
+   "parallelism": 61.1845
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1348,
+   "all_dim": 3.3738,
+   "ratio": 0.6404,
+   "rimness": 0.786,
+   "gap": 4.3087,
+   "frozen": 0.8966
+  }
+ },
+ {
+  "name": "G10",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,x,z,w},{u,z,v,a,b}} -> {{x,u,x,u,u},{x,v},{z,a},{v,x},{a,u},{c,x,w,d,x},{c,y,c,z,z}}",
+  "initial": "{{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1},{1,1,1,1,1}}",
+  "seed": 2118414550,
+  "activity": {
+   "universes": 44,
+   "sites_end": 242.2955,
+   "sites_end_sd": 31.9435,
+   "sites_growth": 0.5363,
+   "choice_bits": 7.3351,
+   "parallelism": 63.5137
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.196,
+   "all_dim": 3.6198,
+   "ratio": 0.6225,
+   "rimness": 0.8559,
+   "gap": 2.9054,
+   "frozen": 0.9331
+  }
+ },
+ {
+  "name": "G11",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,y},{w,y,u,v}} -> {{x,w,a,w},{y,y},{y,y},{z,x},{b,x,x,a},{b,y,z,y}}",
+  "initial": "{{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,2,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,3,1}}",
+  "seed": 947706357,
+  "activity": {
+   "universes": 44,
+   "sites_end": 271.7045,
+   "sites_end_sd": 37.1083,
+   "sites_growth": 0.5587,
+   "choice_bits": 7.528,
+   "parallelism": 69.8235
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1534,
+   "all_dim": 3.39,
+   "ratio": 0.662,
+   "rimness": 0.6873,
+   "gap": 3.799,
+   "frozen": 0.9132
+  }
+ },
+ {
+  "name": "G12",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,y},{w,y,u,v}} -> {{x,w,z,w},{w,a},{w,a},{v,z},{v,a},{a,y,a,y},{a,z,w,b}}",
+  "initial": "{{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,2,1,2}}",
+  "seed": 1781632853,
+  "activity": {
+   "universes": 44,
+   "sites_end": 254.2045,
+   "sites_end_sd": 31.417,
+   "sites_growth": 0.5401,
+   "choice_bits": 7.4117,
+   "parallelism": 66.3572
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.1721,
+   "all_dim": 3.3731,
+   "ratio": 0.6465,
+   "rimness": 0.7828,
+   "gap": 3.4654,
+   "frozen": 0.9226
+  }
+ },
+ {
+  "name": "G13",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z},{w,y,u}} -> {{z,x,u},{z,z},{z,w,v},{z,a},{z,a},{u,y,a},{v,z}}",
+  "initial": "{{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1},{1,1,1}}",
+  "seed": 300943079,
+  "activity": {
+   "universes": 44,
+   "sites_end": 165.3409,
+   "sites_end_sd": 29.217,
+   "sites_growth": 0.4892,
+   "choice_bits": 7.821,
+   "parallelism": 79.8863
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0742,
+   "all_dim": 3.6848,
+   "ratio": 0.5727,
+   "rimness": 0.5849,
+   "gap": 2.2421,
+   "frozen": 0.9339
+  }
+ },
+ {
+  "name": "G14",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,y,z},{w,y,y,u}} -> {{z,x,x,u},{z,w,w,v},{u,y,y,a},{v,z},{a,z}}",
+  "initial": "{{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1},{1,1,1,1}}",
+  "seed": 1593044891,
+  "activity": {
+   "universes": 36,
+   "sites_end": 132.5556,
+   "sites_end_sd": 32.464,
+   "sites_growth": 0.5032,
+   "choice_bits": 7.3764,
+   "parallelism": 67.3298
+  },
+  "dispersion": {
+   "universes": 9,
+   "active_dim": 2.0576,
+   "all_dim": 3.5954,
+   "ratio": 0.5733,
+   "rimness": 0.5949,
+   "gap": 2.3894,
+   "frozen": 0.9373
+  }
+ },
+ {
+  "name": "G15",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u,v},{x,y,a,b},{u,v,c,d}} -> {{x,y,a,y},{u,v},{w,z,e,c},{w,z,e,x},{y,a,e,z,v,c},{a,y,z,e,a,z},{a,a,e,e,z,z},{b,b},{u,v,c,c}}",
+  "initial": "{{1,2,3,2},{1,2,3,2},{1,2,3,2,1,2},{3,2,4,2},{3,2,4,2},{3,2,4,2,3,2},{2,2,4,4,2,2},{4,2,5,2},{4,2,5,2},{4,2,5,2,4,2},{2,2,5,5,2,2},{5,4,1,2},{5,2,1,3},{5,2,1,2,5,2},{2,2,1,1,2,2},{2,2,6,2},{2,2,6,2},{2,2,6,2,2,2},{1,2,3,2,1,2},{3,2,4,2}}",
+  "seed": 425190106,
+  "activity": {
+   "universes": 44,
+   "sites_end": 3381.75,
+   "sites_end_sd": 5466.3946,
+   "sites_growth": 0.6721,
+   "choice_bits": 9.6694,
+   "parallelism": 85.0165
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 2.0936,
+   "all_dim": 2.8312,
+   "ratio": 0.7227,
+   "rimness": 0.893,
+   "gap": 3.4461,
+   "frozen": 0.7136
+  }
+ },
+ {
+  "name": "G16",
+  "series": "G: disordered or solid 3D growth",
+  "rule": "{{x,y,z,w,u,v},{x,y,a},{u,v,b}} -> {{x,y,a},{u,v,b},{w,z,c},{w,z,c},{y,a,c,z,v,b},{a,y,z,c,a,w},{a,a,c,c,z,z},{v,u,b,d},{u,v,w,b}}",
+  "initial": "{{1,2,3},{1,2,3},{1,2,3,2,1,2},{2,2,3,3,2,2},{3,1,4},{3,2,4},{3,2,4,2,3,2},{2,2,4,4,2,2},{4,2,4},{4,2,5},{4,2,5,2,4,2},{2,6,5,5,2,2},{5,2,1},{5,2,1},{5,2,1,2,5,2},{2,2,1,1,2,2},{2,2,6},{2,2,6},{2,2,6,2,2,2}}",
+  "seed": 1284346832,
+  "activity": {
+   "universes": 44,
+   "sites_end": 4812.7045,
+   "sites_end_sd": 6547.921,
+   "sites_growth": 0.7177,
+   "choice_bits": 10.1615,
+   "parallelism": 82.1782
+  },
+  "dispersion": {
+   "universes": 12,
+   "active_dim": 3.1524,
+   "all_dim": 4.4731,
+   "ratio": 0.6481,
+   "rimness": 1.3131,
+   "gap": 1.8361,
+   "frozen": 0.6921
+  }
+ }
+]

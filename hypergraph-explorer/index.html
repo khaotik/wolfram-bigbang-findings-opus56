@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hypergraph explorer</title>
+<link rel="icon" href="data:,">
+<script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark"; } catch {}</script>
+<link rel="stylesheet" href="style.css">
+<script src="explorer.js" defer></script>
+</head>
+<body>
+<header>
+  <label class="big">Chart <select id="kind">
+    <option value="dimension">dimension</option>
+    <option value="activity">activity</option>
+    <option value="dispersion">activity dispersion</option>
+  </select></label>
+  <label>Samples <select id="samples"><option>1<option>2<option>5<option selected>10<option>50</select></label>
+  <fieldset><legend>Log scale</legend>
+    <label><input type="checkbox" id="logx"> x</label>
+    <label><input type="checkbox" id="logy"> y</label>
+  </fieldset>
+  <fieldset id="sets"></fieldset>
+  <label class="mode"><input type="checkbox" id="dark" checked> Dark mode</label>
+</header>
+<main>
+  <section>
+    <div id="plot"><canvas id="chart" role="img"></canvas><p id="message" hidden></p></div>
+    <table><thead><tr id="heads"></tr></thead><tbody id="rows"></tbody></table>
+    <dl id="facts"></dl>
+    <div id="hints"></div>
+  </section>
+  <aside>
+    <h1 id="name"></h1>
+    <button id="open" type="button" aria-haspopup="dialog" aria-describedby="invite"><img id="sequence" width="720" height="540" alt=""></button>
+    <p id="invite">click or tap the image to pick a universe</p>
+    <p class="hint">One worldline of this universe, from its initial condition to 10,000 events: clockwise from the bottom left, then the large picture. The numbers
+      count events.</p>
+    <dl id="about"></dl>
+  </aside>
+</main>
+<dialog id="picker" aria-labelledby="picktitle">
+  <div class="bar"><h2 id="picktitle">Pick a universe</h2><button id="close" type="button">Close</button></div>
+  <div id="cards"></div>
+</dialog>
+</body>
+</html>
